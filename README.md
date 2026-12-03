@@ -144,11 +144,12 @@ curl -X POST http://localhost:3000/api/music/upload \
 - Use a strong, randomly generated `JWT_SECRET`.
 - Never commit real MongoDB or ImageKit credentials.
 
-## 👩‍💻 Author
+## 👨‍💻 Author
 
-Sarika Goyal
+**Shubham Sharma**
 
-GitHub: [sarikaaa05](https://github.com/sarikaaa05)
+- GitHub: [@shubhamsharma0805](https://github.com/shubhamsharma0805)
+- Repository: [spotidy-clone](https://github.com/shubhamsharma0805/spotidy-clone)
 
 ## License
 
