@@ -51,7 +51,7 @@ main project/
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/sarikaaa05/Spotify-Clone.git
+git clone https://github.com/shubhamsharma0805/spotidy-clone
 ```
 
 2. Navigate to the project directory:
